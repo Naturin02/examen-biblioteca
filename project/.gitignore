@@ -1,0 +1,22 @@
+# Composer
+/vendor/
+composer.lock
+
+# Configuración local
+config/database.php
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
