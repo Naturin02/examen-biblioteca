@@ -7,6 +7,7 @@ return [
     'host' => 'localhost',
     'dbname' => 'library_db',
     'username' => 'root',
-    'password' => ''
+    'password' => '',
+    'port' => '3306'
 ];
 
